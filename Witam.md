@@ -1,2 +1,1 @@
-### Welcome
-
+"LOL 😅😂🤣 How🤷‍♂️ can 👦🏿Africa👦🏿 NOT🚫❌ get any water💧 when all they👥 got👉 to do💪 is👉 dig⛏ a 2️⃣✖️2️⃣ hole🕳 and 🅿️our💧2️⃣ water💦 🅱️uckets 🅰️t o🅿️🅿️osite c🅾️rners to Ⓜ️ake an infinite🔁 water🌊 source👍👌💯" - Abraham Lincoln
